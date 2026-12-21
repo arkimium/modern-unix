@@ -286,3 +286,13 @@ lorem ipsum 23</pre></div>
     <img src="https://raw.githubusercontent.com/jesseduffield/lazygit/assets/staging.gif" width="700" />
   </p>
 </p>
+
+<p align="center">
+  <h1 align="center">
+    <a href="https://github.com/ranger/ranger"><code>ranger</code></a>
+  </h1>
+  <p align="center">A VIM-inspired filemanager for the console</p>
+  <p align="center">
+    <img src="https://raw.githubusercontent.com/ranger/ranger-assets/master/screenshots/twopane.png" width="700" />
+  </p>
+</p>
