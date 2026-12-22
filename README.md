@@ -296,3 +296,13 @@ lorem ipsum 23</pre></div>
     <img src="https://raw.githubusercontent.com/ranger/ranger-assets/master/screenshots/twopane.png" width="700" />
   </p>
 </p>
+
+<p align="center">
+  <h1 align="center">
+    <a href="https://github.com/keyle/wez"><code>wez</code></a>
+  </h1>
+  <p align="center">Modern terminal web browser with vim bindings</p>
+  <p align="center">
+    <img src="https://raw.githubusercontent.com/keyle/wez/refs/heads/master/assets/screenshot.png" width="700" />
+  </p>
+</p>
